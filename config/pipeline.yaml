@@ -1,0 +1,8 @@
+landing_root: data/landing
+lake_root: data/lake
+table_format: parquet        # parquet | delta (delta requires delta-spark)
+pii_salt_env: PII_SALT       # name of env var holding the hashing salt
+max_quarantine_ratio: 0.10   # fail the run if more than 10% of claims are rejected
+contracts:
+  claims: contracts/claims.yaml
+  members: contracts/members.yaml
