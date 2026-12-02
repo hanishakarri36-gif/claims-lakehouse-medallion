@@ -1,0 +1,11 @@
+name: members
+owner: member-data-product
+primary_key: [member_id]
+columns:
+  member_id:     {type: string, nullable: false}
+  first_name:    {type: string, pii: true}
+  last_name:     {type: string, pii: true}
+  date_of_birth: {type: date, nullable: false, pii: true}
+  ssn:           {type: string, nullable: false, pii: true}
+  plan_code:     {type: string, nullable: false, allowed: [HMO-GOLD, HMO-SILVER, PPO-GOLD, PPO-BRONZE]}
+  state:         {type: string, nullable: false}

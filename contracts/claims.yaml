@@ -1,0 +1,12 @@
+name: claims
+owner: claims-data-product
+primary_key: [claim_id]
+columns:
+  claim_id:      {type: string, nullable: false}
+  member_id:     {type: string, nullable: false}
+  claim_type:    {type: string, nullable: false, allowed: [PROFESSIONAL, INSTITUTIONAL, PHARMACY]}
+  service_date:  {type: date, nullable: false}
+  billed_amount: {type: "decimal(12,2)", nullable: false, min: 0}
+  paid_amount:   {type: "decimal(12,2)", nullable: false, min: 0}
+  status:        {type: string, nullable: false, allowed: [PAID, DENIED, PENDING]}
+  updated_at:    {type: timestamp, nullable: false}
